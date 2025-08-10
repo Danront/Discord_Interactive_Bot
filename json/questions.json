@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Quel est l'objectif principal du développement durable ?",
+    "choices": [
+      "Favoriser la croissance économique rapide",
+      "Protéger l’environnement tout en assurant le bien-être social et économique",
+      "Limiter le développement des pays riches",
+      "Interdire les énergies fossiles"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Quelle est une des énergies renouvelables ?",
+    "choices": [
+      "Pétrole",
+      "Gaz naturel",
+      "Solaire",
+      "Charbon"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Quelle organisation a adopté les 17 Objectifs de Développement Durable (ODD) ?",
+    "choices": [
+      "Union européenne",
+      "Organisation mondiale du commerce",
+      "ONU",
+      "GIEC"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Quel est le gaz à effet de serre le plus abondant émis par les activités humaines ?",
+    "choices": [
+      "Méthane (CH4)",
+      "Dioxyde de carbone (CO2)",
+      "Ozone (O3)",
+      "Vapeur d’eau"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Quelle est une conséquence du réchauffement climatique ?",
+    "choices": [
+      "Réduction du niveau des mers",
+      "Augmentation de la biodiversité",
+      "Fonte des glaciers",
+      "Amélioration de la qualité de l'air"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Quelle pratique favorise le développement durable ?",
+    "choices": [
+      "Utilisation unique du plastique",
+      "Déforestation massive",
+      "Économie circulaire",
+      "Consommation d'énergie fossile"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Quelle est la principale cause de la déforestation ?",
+    "choices": [
+      "La construction de barrages",
+      "La culture agricole intensive",
+      "Le tourisme durable",
+      "Le développement de zones protégées"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Qu'est-ce que la transition énergétique ?",
+    "choices": [
+      "Changer de fournisseur d’électricité",
+      "Remplacer les énergies fossiles par des énergies renouvelables",
+      "Interdire les transports en commun",
+      "Augmenter la consommation de charbon"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Quel secteur consomme le plus d’énergie dans le monde ?",
+    "choices": [
+      "Industrie",
+      "Transport",
+      "Agriculture",
+      "Bâtiments (chauffage, électricité)"
+    ],
+    "answer": 3
+  },
+  {
+    "question": "Combien d’Objectifs de Développement Durable (ODD) ont été définis par l’ONU ?",
+    "choices": [
+      "10",
+      "15",
+      "17",
+      "20"
+    ],
+    "answer": 2
+  }
+]
