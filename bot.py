@@ -3,30 +3,38 @@ from discord.ext import commands
 from dotenv import load_dotenv
 import os
 
+import keepAlive
+
 load_dotenv()
 
 intents = discord.Intents.all()
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-# Chargement des cogs AU DÉMARRAGE
+EXTENSIONS = [
+    "cogs.jeux",
+    "cogs.sondages",
+    "cogs.help"
+]
+
+# Démarage du bot (quand le bot est pret)
 @bot.event
 async def on_ready():
-    print(f"{bot.user} est prêt !")
-
-    # Charger les cogs D'ABORD
-    try:
-        await bot.load_extension("cogs.sondages")
-        await bot.load_extension("cogs.jeux")
-        print("✅ Cogs chargés.")
-    except Exception as e:
-        print(f"❌ Erreur lors du chargement des cogs : {e}")
-
-    # Puis synchroniser les commandes
+    print(f"✅ Connecté en tant que {bot.user}")
     try:
         synced = await bot.tree.sync()
-        print(f"🔁 Commandes slash synchronisées : {len(synced)}")
+        print(f"🔁 {len(synced)} commandes slash synchronisées.")
     except Exception as e:
-        print(f"❌ Erreur de synchronisation : {e}")
+        print(f"Erreur de sync : {e}")
+
+# Chargement des extentions
+@bot.event
+async def setup_hook():
+    for ext in EXTENSIONS:
+        await bot.load_extension(ext)
+    await bot.tree.sync()
+
+#keep alive the server
+keepAlive.keep_alive()
 
 # Démarrage du bot
 bot.run(os.getenv("DISCORD_TOKEN"))
